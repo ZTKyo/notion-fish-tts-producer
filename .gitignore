@@ -1,0 +1,23 @@
+# Secrets and local identity
+.env
+.env.*
+!.env.example
+notion-fish-tts-producer/config.local.yaml
+
+# Generated audio and project state
+output/
+**/*_TTS/
+**/.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

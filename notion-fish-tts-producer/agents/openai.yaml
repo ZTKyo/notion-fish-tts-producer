@@ -1,0 +1,6 @@
+interface:
+  display_name: "Notion Fish TTS Producer"
+  short_description: "把 Notion 中文讲书终稿按章节生成为 Fish Audio WAV"
+  default_prompt: "Use $notion-fish-tts-producer to turn my finalized Chinese book narration into chapter-level Fish Audio WAV files."
+policy:
+  allow_implicit_invocation: true

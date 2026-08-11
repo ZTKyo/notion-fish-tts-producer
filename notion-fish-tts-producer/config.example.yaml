@@ -1,0 +1,30 @@
+voice:
+  reference_id: ""
+  model: "s2.1-pro"
+  speed: 0.97
+
+audio:
+  format: "wav"
+  sample_rate: 44100
+  latency: "normal"
+
+enhancement:
+  enabled: true
+  mode: "custom"
+  profile: "sleep_book"
+  strength: 0.75
+
+internal_chunking:
+  enabled: true
+  max_chars_per_request: 1800
+  api_chunk_length: 300
+  keep_temp_files: false
+  condition_on_previous_chunks: true
+
+output:
+  one_file_per_chapter: true
+
+retry:
+  max_attempts: 4
+  initial_backoff_seconds: 1.0
+  timeout_seconds: 120
